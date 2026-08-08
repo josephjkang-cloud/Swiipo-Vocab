@@ -1,0 +1,350 @@
+{
+  "c2-abate": {
+    "nuance": {
+      "prompt": "Which word means “to lessen in intensity,” not “to hate intensely”?",
+      "options": ["abate", "abhor", "abject", "abridge"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "As the storm’s winds finally ______, rescue crews were able to reach the flooded neighborhoods.",
+      "options": ["abated", "abhorred", "adulterated", "accrued"],
+      "correctIndex": 0
+    }
+  },
+  "c2-aberrant": {
+    "nuance": {
+      "prompt": "An aberrant result is one that:",
+      "options": ["deviates from the normal pattern", "confirms the hypothesis", "is carefully controlled", "is easy to replicate"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "The lab discarded the ______ measurement because it conflicted with every other trial.",
+      "options": ["aberrant", "adroit", "anodyne", "aesthetic"],
+      "correctIndex": 0
+    }
+  },
+  "c2-abhor": {
+    "nuance": {
+      "prompt": "To abhor something is closest to:",
+      "options": ["hate it intensely", "tolerate it reluctantly", "study it carefully", "imitate it closely"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Many ethicists ______ unnecessary cruelty in animal testing and call for stricter oversight.",
+      "options": ["abhor", "abate", "appease", "acquiesce"],
+      "correctIndex": 0
+    }
+  },
+  "c2-abject": {
+    "nuance": {
+      "prompt": "Abject poverty describes conditions that are:",
+      "options": ["extremely miserable or degraded", "mildly inconvenient", "temporarily delayed", "carefully measured"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Refugees arriving after the conflict were living in ______ conditions, without shelter or clean water.",
+      "options": ["abject", "abstruse", "aesthetic", "anodyne"],
+      "correctIndex": 0
+    }
+  },
+  "c2-abrogate": {
+    "nuance": {
+      "prompt": "To abrogate a law is to:",
+      "options": ["officially end or repeal it", "strengthen its penalties", "translate it carefully", "interpret it loosely"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Parliament voted to ______ the outdated statute rather than amend it piece by piece.",
+      "options": ["abrogate", "adulterate", "ameliorate", "acquiesce"],
+      "correctIndex": 0
+    }
+  },
+  "c2-abstruse": {
+    "nuance": {
+      "prompt": "Abstruse writing is typically:",
+      "options": ["difficult to understand", "deliberately offensive", "cheerfully eager", "visually beautiful"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Even specialists found the paper’s ______ mathematical arguments hard to follow.",
+      "options": ["abstruse", "adroit", "anodyne", "abject"],
+      "correctIndex": 0
+    }
+  },
+  "c2-accede": {
+    "nuance": {
+      "prompt": "To accede to a demand is to:",
+      "options": ["agree to it", "reject it firmly", "delay it forever", "mock it publicly"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "After weeks of strikes, the company finally ______ to the workers’ demand for safer shifts.",
+      "options": ["acceded", "abhorred", "abated", "adulterated"],
+      "correctIndex": 0
+    }
+  },
+  "c2-acquiesce": {
+    "nuance": {
+      "prompt": "Acquiesce suggests acceptance that is:",
+      "options": ["reluctant", "enthusiastic", "illegal", "temporary only by definition"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Tired of arguing, he ______ to the proposal even though he still doubted its wisdom.",
+      "options": ["acquiesced", "abrogated", "bolstered", "adulterated"],
+      "correctIndex": 0
+    }
+  },
+  "c2-acrimonious": {
+    "nuance": {
+      "prompt": "An acrimonious debate is:",
+      "options": ["bitter and hostile", "calm and measured", "brief and forgettable", "strictly technical"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "What began as a polite hearing turned ______ as each side accused the other of bad faith.",
+      "options": ["acrimonious", "anodyne", "aesthetic", "adroit"],
+      "correctIndex": 0
+    }
+  },
+  "c2-adroit": {
+    "nuance": {
+      "prompt": "An adroit response is:",
+      "options": ["skillful and clever", "clumsy and slow", "hostile and bitter", "vague and evasive"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Her ______ handling of the follow-up questions impressed even skeptical reporters.",
+      "options": ["adroit", "abject", "aberrant", "apathetic"],
+      "correctIndex": 0
+    }
+  },
+  "c2-adulterate": {
+    "nuance": {
+      "prompt": "To adulterate a product is to:",
+      "options": ["make it impure by adding inferior material", "improve its purity", "advertise it widely", "price it fairly"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Inspectors found that the supplier had ______ the olive oil with cheaper seed oils.",
+      "options": ["adulterated", "ameliorated", "abated", "appeased"],
+      "correctIndex": 0
+    }
+  },
+  "c2-aesthetic": {
+    "nuance": {
+      "prompt": "An aesthetic concern focuses on:",
+      "options": ["beauty or artistic value", "legal liability", "statistical power", "market share alone"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Critics praised the museum’s ______ choices even when they questioned its historical framing.",
+      "options": ["aesthetic", "acrimonious", "abject", "aberrant"],
+      "correctIndex": 0
+    }
+  },
+  "c2-alacrity": {
+    "nuance": {
+      "prompt": "Which best captures cheerful eagerness rather than reluctant acceptance?",
+      "options": ["alacrity", "acquiescence", "ambivalence", "anodyne"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "The volunteers accepted the overnight shifts with surprising ______, arriving early and ready to work.",
+      "options": ["alacrity", "acrimony", "abjection", "abstraction"],
+      "correctIndex": 0
+    }
+  },
+  "c2-ameliorate": {
+    "nuance": {
+      "prompt": "To ameliorate a problem is closest to:",
+      "options": ["make it better", "make it worse", "ignore it", "document it"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "The new housing policy was designed to ______ overcrowding without raising rents sharply.",
+      "options": ["ameliorate", "abrogate", "adulterate", "aggrandize"],
+      "correctIndex": 0
+    }
+  },
+  "c2-ambivalent": {
+    "nuance": {
+      "prompt": "Ambivalent feelings are best described as:",
+      "options": ["conflicting", "uniformly positive", "apathetic", "hostile"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "She remained ______ about the offer: excited by the opportunity, uneasy about leaving her hometown.",
+      "options": ["ambivalent", "adroit", "anodyne", "abject"],
+      "correctIndex": 0
+    }
+  },
+  "c2-anachronistic": {
+    "nuance": {
+      "prompt": "Something anachronistic belongs to:",
+      "options": ["the wrong historical period", "the exact present moment only", "a purely scientific category", "an anonymous author"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "A smartphone ringing in a medieval drama would feel ______ to most viewers.",
+      "options": ["anachronistic", "anodyne", "adroit", "aesthetic"],
+      "correctIndex": 0
+    }
+  },
+  "c2-anodyne": {
+    "nuance": {
+      "prompt": "An anodyne statement is typically:",
+      "options": ["unlikely to offend; bland", "harsh and confrontational", "technically precise", "emotionally raw"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Hoping to avoid controversy, the mayor delivered an ______ speech that satisfied almost no one.",
+      "options": ["anodyne", "acrimonious", "aberrant", "abject"],
+      "correctIndex": 0
+    }
+  },
+  "c2-antipathy": {
+    "nuance": {
+      "prompt": "Antipathy is closest to:",
+      "options": ["strong dislike", "mild curiosity", "cheerful eagerness", "reluctant agreement"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "His long-standing ______ toward bureaucracy made him a poor fit for the regulatory agency.",
+      "options": ["antipathy", "alacrity", "ambivalence", "aesthetic"],
+      "correctIndex": 0
+    }
+  },
+  "c2-apathy": {
+    "nuance": {
+      "prompt": "Apathy describes:",
+      "options": ["lack of interest or concern", "intense enthusiasm", "bitter hostility", "careful neutrality"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Voter ______, more than active opposition, explained the historically low turnout.",
+      "options": ["apathy", "alacrity", "acrimony", "antipathy"],
+      "correctIndex": 0
+    }
+  },
+  "c2-appease": {
+    "nuance": {
+      "prompt": "To appease someone is to:",
+      "options": ["calm them by satisfying demands", "challenge them openly", "ignore them completely", "imitate them closely"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "The council lowered fees in an attempt to ______ protesters without rewriting the whole ordinance.",
+      "options": ["appease", "abhor", "abrogate", "adulterate"],
+      "correctIndex": 0
+    }
+  },
+  "c1-abundant": {
+    "nuance": {
+      "prompt": "Abundant is closest in meaning to:",
+      "options": ["plentiful", "scarce", "adequate only", "temporary"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "The region’s ______ rainfall supports dense forests that would not survive in arid climates.",
+      "options": ["abundant", "arbitrary", "ambiguous", "adjacent"],
+      "correctIndex": 0
+    }
+  },
+  "c1-ambiguous": {
+    "nuance": {
+      "prompt": "An ambiguous statement is one that:",
+      "options": ["has more than one possible meaning", "is clearly false", "is overly detailed", "is emotionally charged"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Because the survey question was ______, respondents interpreted it in conflicting ways.",
+      "options": ["ambiguous", "adequate", "adjacent", "arbitrary"],
+      "correctIndex": 0
+    }
+  },
+  "c1-arbitrary": {
+    "nuance": {
+      "prompt": "An arbitrary rule is based on:",
+      "options": ["personal choice rather than reason", "careful empirical evidence", "universal moral law", "random chance alone by definition"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Critics called the cutoff score ______ because no research justified that exact threshold.",
+      "options": ["arbitrary", "abundant", "adequate", "beneficial"],
+      "correctIndex": 0
+    }
+  },
+  "c1-corroborate": {
+    "nuance": {
+      "prompt": "Corroborate is closest to:",
+      "options": ["confirm with evidence", "dispute loudly", "summarize briefly", "speculate freely"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Independent lab tests ______ the original findings, reducing doubt about measurement error.",
+      "options": ["corroborated", "contradicted", "concealed", "conflated"],
+      "correctIndex": 0
+    }
+  },
+  "c2-bolster": {
+    "nuance": {
+      "prompt": "To bolster a claim is to:",
+      "options": ["strengthen it", "contradict it", "ignore it", "complicate it"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Additional satellite data helped ______ the researchers’ claim that ice cover was shrinking.",
+      "options": ["bolster", "abrogate", "obfuscate", "qualify"],
+      "correctIndex": 0
+    }
+  },
+  "c2-cajole": {
+    "nuance": {
+      "prompt": "To cajole someone is to:",
+      "options": ["persuade with flattery or gentle urging", "threaten with force", "ignore their concerns", "formally prosecute them"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "She managed to ______ reluctant donors into supporting the scholarship fund.",
+      "options": ["cajole", "abrogate", "adulterate", "appease"],
+      "correctIndex": 0
+    }
+  },
+  "c2-capricious": {
+    "nuance": {
+      "prompt": "A capricious decision is:",
+      "options": ["impulsive and unpredictable", "carefully reasoned", "legally binding", "universally popular"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Investors grew uneasy with the CEO’s ______ strategy shifts, which seemed to follow mood more than data.",
+      "options": ["capricious", "circumspect", "cogent", "adroit"],
+      "correctIndex": 0
+    }
+  },
+  "c2-circumspect": {
+    "nuance": {
+      "prompt": "A circumspect analyst is:",
+      "options": ["careful and wary", "reckless and bold", "bitter and hostile", "indifferent"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "Given the fragile ceasefire, diplomats remained ______ in their public comments.",
+      "options": ["circumspect", "capricious", "acrimonious", "abject"],
+      "correctIndex": 0
+    }
+  },
+  "c2-cogent": {
+    "nuance": {
+      "prompt": "A cogent argument is:",
+      "options": ["clear and convincing", "vague and wandering", "deliberately bland", "emotionally hostile"],
+      "correctIndex": 0
+    },
+    "sat": {
+      "passage": "The economist offered a ______ case for reforming the tax credit before the next fiscal year.",
+      "options": ["cogent", "capricious", "anodyne", "aberrant"],
+      "correctIndex": 0
+    }
+  }
+}
