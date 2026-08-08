@@ -1,5 +1,12 @@
-node_modules
-dist
+node_modules/
+dist/
 .DS_Store
 *.log
 .vite
+
+# mobile build artifacts (source is tracked)
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/.claude/

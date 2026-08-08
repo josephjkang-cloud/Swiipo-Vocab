@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "extract:pdfs": "python3 scripts/extract_vocab.py",
-    "import:excel": "python3 scripts/import_excel.py"
+    "import:excel": "python3 scripts/import_excel.py",
+    "mobile": "npm --prefix mobile start",
+    "mobile:ios": "npm --prefix mobile run ios"
   },
   "dependencies": {
     "react": "^19.0.0",

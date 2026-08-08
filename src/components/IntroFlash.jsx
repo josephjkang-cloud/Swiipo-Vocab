@@ -67,12 +67,14 @@ export default function IntroFlash({
           Intro {index + 1} / {words.length}
         </p>
         <h2 className="flash-word">{word.display}</h2>
-        {showDef && (
-          <>
-            <p className="flash-def">{word.definition}</p>
-            <p className="flash-ex">{word.example}</p>
-          </>
-        )}
+        <div className="flash-def-slot">
+          {showDef && (
+            <>
+              <p className="flash-def">{word.definition}</p>
+              <p className="flash-ex">{word.example}</p>
+            </>
+          )}
+        </div>
       </div>
 
       <div className="progress-dots" aria-hidden>

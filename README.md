@@ -1,32 +1,30 @@
-# SAT Spacing
+# SAT Spacing / Swiipo Vocab
 
-Local-first, gamified SAT vocabulary practice: timed intro flash → deselect known words → short retrieval session (swipe / cloze / fading stages) with spaced repetition.
+Local-first, gamified SAT vocabulary practice.
 
-## Run
+## Web app
 
 ```bash
 npm install
-npm run extract:pdfs   # rebuilds public/data from source/*.pdf
+npm run extract:pdfs
 npm run dev
 ```
 
-Open the URL Vite prints (usually `http://localhost:5173`).
-
-## Add more words later
-
-- Drop PDFs in `source/` and run `npm run extract:pdfs`, or
-- Prefer Excel/CSV:
+## Mobile app (Expo)
 
 ```bash
-npm run import:excel -- path/to/words.xlsx
+cd mobile
+npm install
+npm start
 ```
 
-Expected columns: `word`, `definition`, `example` (optional), `source` (optional), `pos` (optional).
+Then scan the QR code with **Expo Go** on your phone (same Wi‑Fi), or press `i` for iOS simulator.
 
-## Data layout
+The phone app includes:
+- Timed intro flash + deselect
+- Swipe L/R definitions, swipe down = don’t know
+- Cloze + starter nuance/SAT items
+- SRS intervals + lesson cooldown
+- Local notification when a lesson unlocks again
 
-- `public/data/words.json` — canonical bank
-- `public/data/lists.json` + `lists/lesson-*.json` — ~20-word lessons
-- `public/data/items/advanced.json` — hand-authored nuance + mini SAT items
-
-Progress, cooldowns, and settings live in the browser (`localStorage`). No account required.
+Progress is stored on-device (AsyncStorage). Cloud sync / paid unlocks come later.

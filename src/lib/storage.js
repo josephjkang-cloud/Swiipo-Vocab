@@ -3,8 +3,8 @@ const STORAGE_KEY = 'sat-spacing-v1'
 const defaultSettings = {
   muted: false,
   cooldownMinutes: 30,
-  introRevealMs: 1800,
-  introBeatMs: 4500,
+  introRevealMs: 1000,
+  introBeatMs: 3000,
 }
 
 const defaultState = () => ({
@@ -21,9 +21,9 @@ export function loadState() {
     if (!raw) return defaultState()
     const parsed = JSON.parse(raw)
     const settings = { ...defaultSettings, ...(parsed.settings || {}) }
-    // Bump older shorter intro timings so existing installs pick up the slower pace
-    if (settings.introRevealMs <= 1000) settings.introRevealMs = defaultSettings.introRevealMs
-    if (settings.introBeatMs <= 2800) settings.introBeatMs = defaultSettings.introBeatMs
+    // Keep intro pacing on the current product defaults (3s beat)
+    settings.introRevealMs = defaultSettings.introRevealMs
+    settings.introBeatMs = defaultSettings.introBeatMs
     return {
       ...defaultState(),
       ...parsed,
