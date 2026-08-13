@@ -10,3 +10,15 @@ export const colors = {
   bad: '#c45c4a',
   line: 'rgba(242, 235, 224, 0.12)',
 }
+
+/** ~25% larger than the original UI scale for easier reading on phone. */
+export const type = {
+  xs: 13,
+  sm: 16,
+  md: 18,
+  lg: 21,
+  xl: 26,
+  xxl: 34,
+  hero: 42,
+  display: 48,
+}

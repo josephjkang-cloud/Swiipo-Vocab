@@ -9,7 +9,7 @@ import {
   type TextStyle,
 } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
-import { colors } from '../theme'
+import { colors, type } from '../theme'
 
 export function Shell({ children }: { children: ReactNode }) {
   return (
@@ -85,17 +85,17 @@ const styles = StyleSheet.create({
   },
   badge: {
     color: colors.accent,
-    fontSize: 11,
+    fontSize: type.xs,
     fontWeight: '700',
     letterSpacing: 1.2,
     marginBottom: 4,
   },
   brand: {
     color: colors.ink,
-    fontSize: 34,
+    fontSize: type.hero,
     fontWeight: '700',
   },
-  tagline: { color: colors.inkDim, marginTop: 4, fontSize: 15 },
+  tagline: { color: colors.inkDim, marginTop: 4, fontSize: type.md },
   panel: {
     backgroundColor: 'rgba(26, 35, 50, 0.85)',
     borderColor: colors.line,
@@ -108,7 +108,7 @@ const styles = StyleSheet.create({
     borderColor: colors.line,
     backgroundColor: colors.bg2,
     borderRadius: 12,
-    paddingVertical: 12,
+    paddingVertical: 14,
     paddingHorizontal: 14,
   },
   btnPrimary: {
@@ -116,7 +116,12 @@ const styles = StyleSheet.create({
     borderColor: 'transparent',
   },
   btnGhost: { backgroundColor: 'transparent' },
-  btnText: { color: colors.ink, fontWeight: '700', textAlign: 'center' },
+  btnText: {
+    color: colors.ink,
+    fontWeight: '700',
+    textAlign: 'center',
+    fontSize: type.md,
+  },
   btnTextPrimary: { color: '#1a1208' },
-  meta: { color: colors.inkDim, fontSize: 13 },
+  meta: { color: colors.inkDim, fontSize: type.sm },
 })

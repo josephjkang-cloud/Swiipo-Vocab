@@ -19,7 +19,7 @@ import {
   type AppState,
 } from './src/lib/storage'
 import { nextProgress, type VocabWord } from './src/lib/srs'
-import { colors } from './src/theme'
+import { colors, type } from './src/theme'
 
 import wordsData from './src/data/words.json'
 import listsData from './src/data/lists.json'
@@ -336,7 +336,12 @@ const styles = StyleSheet.create({
     gap: 12,
     padding: 16,
   },
-  bootText: { color: colors.inkDim },
-  errorTitle: { color: colors.bad, fontSize: 20, fontWeight: '700', marginBottom: 8 },
-  errorBody: { color: colors.ink, fontSize: 14, lineHeight: 20 },
+  bootText: { color: colors.inkDim, fontSize: type.md },
+  errorTitle: {
+    color: colors.bad,
+    fontSize: type.xl,
+    fontWeight: '700',
+    marginBottom: 8,
+  },
+  errorBody: { color: colors.ink, fontSize: type.sm, lineHeight: 22 },
 })

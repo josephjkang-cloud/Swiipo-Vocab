@@ -11,7 +11,7 @@ import {
 } from '../lib/srs'
 import { getWordProgress, type AppState } from '../lib/storage'
 import { playCorrect, playWrong } from '../lib/audio'
-import { colors } from '../theme'
+import { colors, type } from '../theme'
 
 const THRESH = 56
 
@@ -297,7 +297,7 @@ const styles = StyleSheet.create({
   arena: { flex: 1, gap: 12, marginTop: 8 },
   word: {
     color: colors.ink,
-    fontSize: 34,
+    fontSize: type.hero,
     fontWeight: '700',
     textAlign: 'center',
   },
@@ -312,17 +312,22 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   paneHot: { borderColor: colors.accent },
-  paneText: { color: colors.ink, textAlign: 'center', lineHeight: 22 },
+  paneText: {
+    color: colors.ink,
+    textAlign: 'center',
+    fontSize: type.md,
+    lineHeight: 26,
+  },
   dontKnow: {
     borderWidth: 1,
     borderStyle: 'dashed',
     borderColor: colors.line,
     borderRadius: 14,
-    padding: 12,
+    padding: 14,
     alignItems: 'center',
   },
   dontKnowHot: { borderColor: colors.bad, backgroundColor: 'rgba(196,92,74,0.12)' },
-  dontKnowText: { color: colors.inkDim },
+  dontKnowText: { color: colors.inkDim, fontSize: type.md },
   ghost: {
     position: 'absolute',
     top: '42%',
@@ -338,8 +343,18 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  ghostText: { color: colors.accent, fontWeight: '800', fontSize: 10, letterSpacing: 1 },
-  cloze: { color: colors.ink, fontSize: 17, lineHeight: 26, textAlign: 'center' },
+  ghostText: {
+    color: colors.accent,
+    fontWeight: '800',
+    fontSize: type.xs,
+    letterSpacing: 1,
+  },
+  cloze: {
+    color: colors.ink,
+    fontSize: type.lg,
+    lineHeight: 30,
+    textAlign: 'center',
+  },
   flash: {
     position: 'absolute',
     top: 0,
@@ -354,7 +369,7 @@ const styles = StyleSheet.create({
   flashBad: { backgroundColor: 'rgba(196,92,74,0.42)' },
   flashText: {
     color: colors.ink,
-    fontSize: 28,
+    fontSize: type.xxl,
     fontWeight: '700',
   },
 })

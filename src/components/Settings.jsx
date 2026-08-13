@@ -4,7 +4,7 @@ export default function Settings({ settings, onChange, onBack }) {
   return (
     <div className="app-shell">
       <header>
-        <h1 className="brand" style={{ fontSize: '1.9rem' }}>
+        <h1 className="brand" style={{ fontSize: 'clamp(2rem, 5vw, 2.5rem)' }}>
           {STRINGS.settings}
         </h1>
       </header>

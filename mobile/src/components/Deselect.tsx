@@ -2,7 +2,7 @@ import { Text, View, StyleSheet, Pressable } from 'react-native'
 import { Shell, Brand, Panel, Btn, Meta, ScrollView } from './ui'
 import { STRINGS } from '../lib/strings'
 import type { VocabWord } from '../lib/srs'
-import { colors } from '../theme'
+import { colors, type } from '../theme'
 
 export default function Deselect({
   words,
@@ -55,17 +55,22 @@ export default function Deselect({
 }
 
 const styles = StyleSheet.create({
-  title: { color: colors.ink, fontSize: 22, fontWeight: '700', marginBottom: 10 },
+  title: {
+    color: colors.ink,
+    fontSize: type.xl,
+    fontWeight: '700',
+    marginBottom: 10,
+  },
   row: {
     flexDirection: 'row',
     gap: 10,
-    paddingVertical: 10,
+    paddingVertical: 12,
     borderBottomWidth: 1,
     borderBottomColor: colors.line,
   },
   box: {
-    width: 22,
-    height: 22,
+    width: 24,
+    height: 24,
     borderRadius: 6,
     borderWidth: 1,
     borderColor: colors.line,
@@ -74,6 +79,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   boxOn: { backgroundColor: colors.accent, borderColor: colors.accent },
-  check: { color: '#1a1208', fontWeight: '800', fontSize: 12 },
-  word: { color: colors.ink, fontWeight: '700' },
+  check: { color: '#1a1208', fontWeight: '800', fontSize: type.xs },
+  word: { color: colors.ink, fontWeight: '700', fontSize: type.md },
 })

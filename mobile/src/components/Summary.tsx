@@ -2,7 +2,7 @@ import { Text, View, StyleSheet } from 'react-native'
 import { Shell, Brand, Btn, Meta } from './ui'
 import { STRINGS } from '../lib/strings'
 import { formatDuration } from '../lib/srs'
-import { colors } from '../theme'
+import { colors, type } from '../theme'
 
 export default function Summary({
   wrongs,
@@ -45,7 +45,12 @@ function Stat({ label, value }: { label: string; value: string }) {
 }
 
 const styles = StyleSheet.create({
-  title: { color: colors.ink, fontSize: 28, fontWeight: '700', marginBottom: 14 },
+  title: {
+    color: colors.ink,
+    fontSize: type.xxl,
+    fontWeight: '700',
+    marginBottom: 14,
+  },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginBottom: 18 },
   stat: {
     width: '47%',
@@ -55,7 +60,7 @@ const styles = StyleSheet.create({
   },
   value: {
     color: colors.ink,
-    fontSize: 22,
+    fontSize: type.xl,
     fontWeight: '700',
     marginTop: 4,
   },

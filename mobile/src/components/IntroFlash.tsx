@@ -4,7 +4,7 @@ import { Shell, Panel, Btn, Meta } from './ui'
 import { STRINGS } from '../lib/strings'
 import { playTick, playReveal } from '../lib/audio'
 import type { VocabWord } from '../lib/srs'
-import { colors } from '../theme'
+import { colors, type } from '../theme'
 
 export default function IntroFlash({
   words,
@@ -82,7 +82,7 @@ export default function IntroFlash({
 }
 
 const WORD_TOP = 110
-const DEF_TOP = 178
+const DEF_TOP = 190
 
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: 12, gap: 8 },
@@ -108,10 +108,10 @@ const styles = StyleSheet.create({
   },
   word: {
     color: colors.ink,
-    fontSize: 40,
+    fontSize: type.display,
     fontWeight: '700',
     textAlign: 'center',
-    lineHeight: 48,
+    lineHeight: 56,
   },
   defAnchor: {
     position: 'absolute',
@@ -121,6 +121,17 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 10,
   },
-  def: { color: colors.ink, fontSize: 18, textAlign: 'center', lineHeight: 26 },
-  ex: { color: colors.inkDim, fontStyle: 'italic', textAlign: 'center', lineHeight: 22 },
+  def: {
+    color: colors.ink,
+    fontSize: type.lg,
+    textAlign: 'center',
+    lineHeight: 30,
+  },
+  ex: {
+    color: colors.inkDim,
+    fontStyle: 'italic',
+    textAlign: 'center',
+    fontSize: type.md,
+    lineHeight: 26,
+  },
 })

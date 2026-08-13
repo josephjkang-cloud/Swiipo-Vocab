@@ -7,7 +7,7 @@ export default function Deselect({ words, knownIds, onToggle, onStart }) {
   return (
     <div className="app-shell">
       <header>
-        <h1 className="brand" style={{ fontSize: '1.8rem' }}>
+        <h1 className="brand" style={{ fontSize: 'clamp(2rem, 5vw, 2.4rem)' }}>
           {STRINGS.deselectTitle}
         </h1>
         <p className="tagline">{STRINGS.deselectHint}</p>

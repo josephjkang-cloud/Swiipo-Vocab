@@ -3,7 +3,7 @@ import { Shell, Brand, Panel, Btn, Meta, ScrollView } from './ui'
 import { STRINGS } from '../lib/strings'
 import { formatDuration } from '../lib/srs'
 import { getListMeta, isListLocked, type AppState } from '../lib/storage'
-import { colors } from '../theme'
+import { colors, type } from '../theme'
 
 type ListIndex = { id: string; title: string; subtitle: string; count: number }
 
@@ -66,14 +66,19 @@ export default function Home({
 }
 
 const styles = StyleSheet.create({
-  section: { color: colors.inkDim, marginBottom: 8, fontWeight: '600' },
+  section: {
+    color: colors.inkDim,
+    marginBottom: 8,
+    fontWeight: '600',
+    fontSize: type.md,
+  },
   card: {
     borderWidth: 1,
     borderColor: colors.line,
     backgroundColor: colors.bg2,
     borderRadius: 14,
-    padding: 12,
+    padding: 14,
     gap: 2,
   },
-  title: { color: colors.ink, fontWeight: '700', fontSize: 16 },
+  title: { color: colors.ink, fontWeight: '700', fontSize: type.md },
 })
