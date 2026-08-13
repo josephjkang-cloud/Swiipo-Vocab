@@ -2,7 +2,7 @@ import { Text, TextInput, View, StyleSheet, Switch } from 'react-native'
 import { Shell, Brand, Panel, Btn, Meta } from './ui'
 import { STRINGS } from '../lib/strings'
 import type { Settings } from '../lib/storage'
-import { colors } from '../theme'
+import { colors, type } from '../theme'
 
 export default function SettingsScreen({
   settings,
@@ -77,14 +77,20 @@ function Field({
 }
 
 const styles = StyleSheet.create({
-  title: { color: colors.ink, fontSize: 26, fontWeight: '700', marginBottom: 12 },
+  title: {
+    color: colors.ink,
+    fontSize: type.xxl,
+    fontWeight: '700',
+    marginBottom: 12,
+  },
   row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   input: {
     borderWidth: 1,
     borderColor: colors.line,
     borderRadius: 10,
-    padding: 10,
+    padding: 12,
     color: colors.ink,
     backgroundColor: colors.bg0,
+    fontSize: type.md,
   },
 })

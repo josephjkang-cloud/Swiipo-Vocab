@@ -32,7 +32,7 @@ export default function Home({
       </section>
 
       <section>
-        <h2 style={{ fontSize: '1rem', margin: '0 0 0.6rem', color: 'var(--ink-dim)' }}>
+        <h2 style={{ fontSize: '1.15rem', margin: '0 0 0.6rem', color: 'var(--ink-dim)' }}>
           {STRINGS.homePick}
         </h2>
         <div className="list-grid">

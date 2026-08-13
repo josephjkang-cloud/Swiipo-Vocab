@@ -14,7 +14,7 @@ export default function Summary({
   return (
     <div className="app-shell">
       <header>
-        <h1 className="brand" style={{ fontSize: '2rem' }}>
+        <h1 className="brand" style={{ fontSize: 'clamp(2.1rem, 5vw, 2.6rem)' }}>
           {STRINGS.summaryTitle}
         </h1>
         <p className="tagline">Efficiency = fewer misses to clear the list.</p>
@@ -35,7 +35,7 @@ export default function Summary({
         </div>
         <div className="stat">
           <span className="meta">{STRINGS.nextUnlock}</span>
-          <strong style={{ fontSize: '1.15rem' }}>{formatDuration(unlockIn)}</strong>
+          <strong style={{ fontSize: '1.35rem' }}>{formatDuration(unlockIn)}</strong>
         </div>
       </div>
 
